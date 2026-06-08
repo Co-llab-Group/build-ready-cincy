@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BuildReady Cincinnati</title>
+  <style>
+    :root {
+      --paper: #f3efe6;
+      --panel: #fbf9f4;
+      --ink: #1d1b18;
+      --brick: #9c3b2e;
+      --teal: #35635f;
+      --line: #d3ccbe;
+      --muted: #6b6358;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, serif;
+    }
+
+    main {
+      width: min(920px, calc(100vw - 40px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(42px, 8vw, 84px);
+      line-height: .9;
+      font-weight: 600;
+      letter-spacing: -.03em;
+    }
+
+    .accent {
+      color: var(--brick);
+    }
+
+    .tag {
+      margin-top: 12px;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 20px;
+      font-style: italic;
+      line-height: 1.35;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 34px;
+    }
+
+    a.card {
+      display: block;
+      min-height: 150px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a.card:hover,
+    a.card:focus {
+      border-color: var(--brick);
+      outline: 0;
+    }
+
+    .label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--teal);
+      font-weight: 700;
+    }
+
+    .title {
+      margin-top: 20px;
+      font-size: 24px;
+      line-height: 1.05;
+      font-weight: 700;
+    }
+
+    .desc {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>BuildReady <span class="accent">Cincinnati</span></h1>
+    <p class="tag">Design competition materials and board exports for Cincinnati missing-middle housing concepts.</p>
+
+    <section class="links" aria-label="Project links">
+      <a class="card" href="design-competition/boards/2-family/board/porchlight-board.html">
+        <div class="label">Interactive HTML</div>
+        <div class="title">Porchlight Board</div>
+        <div class="desc">Responsive board with click-to-enlarge image review.</div>
+      </a>
+      <a class="card" href="design-competition/boards/2-family/out/porchlight-board-letter.pdf">
+        <div class="label">PDF Export</div>
+        <div class="title">Letter Landscape PDF</div>
+        <div class="desc">One-page print-ready PDF generated from the board.</div>
+      </a>
+      <a class="card" href="README.md">
+        <div class="label">Reference</div>
+        <div class="title">BuildReady Notes</div>
+        <div class="desc">Program reference and source notes for the broader BuildReady work.</div>
+      </a>
+    </section>
+  </main>
+</body>
+</html>

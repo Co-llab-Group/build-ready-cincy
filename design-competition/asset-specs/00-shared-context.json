@@ -1,0 +1,237 @@
+{
+  "_what_this_is": "Shared context for every BuildReady asset spec in this folder (board spec, scoring rubric, design system, constraints, assembly, narrative drafts).",
+  "project": "Cincinnati BuildReady Design Competition - Asset Manifest",
+  "version": "1.0",
+  "generated": "2026-06-08",
+  "competition": {
+    "name": "City of Cincinnati BuildReady Open-Call Middle Housing Design Competition",
+    "opens": "2026-05-27",
+    "submission_deadline": "2026-08-14T12:00:00-04:00",
+    "qa_sessions": [
+      "2026-06-11T12:00:00-04:00",
+      "2026-07-16T15:00:00-04:00"
+    ],
+    "submit_via": "City of Cincinnati Bonfire portal (free account) - bit.ly/Build-Ready",
+    "board_spec": {
+      "size_inches": [
+        40,
+        30
+      ],
+      "orientation": "landscape",
+      "dpi": 300,
+      "color_space": "RGB recommended (CMYK accepted)",
+      "file_format": "single flattened PDF",
+      "max_file_size_mb": 25,
+      "boards": "one separate board (and separate submission) per building type",
+      "anonymity": "NO names, logos, firm identifiers, or identifying info anywhere on the board or in the filename",
+      "filename_convention": "BuildReady_[BuildingType]_[Professional|Student]_[SubmissionName].pdf",
+      "filename_examples": [
+        "BuildReady_2Family_Professional_Porchlight.pdf",
+        "BuildReady_3Family_Professional_Stackhouse.pdf",
+        "BuildReady_4Family_Professional_Courtstack.pdf"
+      ]
+    },
+    "required_board_content": [
+      "Submission title",
+      "Building footprint within max building dimensions on a lot meeting lot dimensions (see Table 2 / shared_constraints)",
+      "One floor plan per level AND one building section, drawn to scale",
+      "Square footage range, number of bedrooms, number of bathrooms, key unit details",
+      "1-2 concept renderings communicating massing, facade design, and key architectural features",
+      "Concept narrative, 300 words maximum (callouts/labels do not count toward the word count)"
+    ],
+    "ai_policy": "AI use is permitted for idea generation, rendering, and text. Use sparingly and DECLARE how AI was used in the submission form. No points deducted for AI use.",
+    "scoring_rubric": {
+      "contextual": 25,
+      "attainable": 25,
+      "creative": 15,
+      "community_priorities_TSG": 15,
+      "scalable": 10,
+      "sustainable": 5,
+      "universal_design_accessibility": 5,
+      "rfp_bonus": "Any qualifying entry earns +5 of 100 on the Fall 2026 pre-approved-plans RFP"
+    },
+    "disqualifiers": [
+      "Exceeding the Table 2 maximum building dimensions for the typology",
+      "Missing any required board content",
+      "Identifying information present on board or filename",
+      "Front-loaded garage (prohibited)"
+    ]
+  },
+  "design_system": {
+    "concept_names": {
+      "2-family": "PORCHLIGHT",
+      "3-family": "STACKHOUSE",
+      "4-family": "COURTSTACK"
+    },
+    "narrative_thesis": "AI-generated yet production-credible missing-middle concepts that are Contextual, Attainable, and Scalable - one repeatable plan tuned to Cincinnati's most common vacant lots.",
+    "board_palette": {
+      "background_paper": "#f4f1ea",
+      "ink": "#1f1f1f",
+      "accent_primary_brick": "#9c3b2e",
+      "accent_secondary_slate_teal": "#3a6b6b",
+      "neutral_line": "#888888",
+      "drawing_glazing_tint": "#cce0ff"
+    },
+    "board_fonts": {
+      "display_title": "Fraunces (high-contrast characterful serif)",
+      "body_narrative": "Spectral or Newsreader (refined serif)",
+      "labels_specs_dimensions": "Spline Sans Mono or IBM Plex Mono",
+      "note": "Fonts are a recommendation for visual coherence; substitute equivalents if your assembly tool differs. Avoid Inter/Roboto/Arial/system defaults."
+    },
+    "material_palette_TSG": {
+      "use_positive_impact_low_cost": [
+        "High-quality insulation / high-performance envelope",
+        "Fiber-cement (Hardie) lap siding",
+        "Cedar-shingle or scallop siding accent (gable peaks)",
+        "Architectural asphalt shingle roof",
+        "Gabled roofs (simple)",
+        "Mid-grade fiberglass or aluminum windows",
+        "Covered front porches (with simple columns)",
+        "1.5 baths"
+      ],
+      "use_with_care_positive_impact_high_cost": [
+        "Solid brick or brick veneer facade",
+        "Decorative wood elements",
+        "Metal roofs",
+        "ADA accommodations/ramps",
+        "2 baths"
+      ],
+      "avoid_cost_flagged_by_TSG": [
+        "Vinyl siding and vinyl windows",
+        "Slate roofing",
+        "Wood windows",
+        "Detached garage",
+        "Driveway",
+        "Complex roof styles with many dormers",
+        "Flat roofs",
+        "Front stoops (prefer covered porch)",
+        "Basements",
+        "Front-loaded garages (also a disqualifier)"
+      ],
+      "note_sustainability_tension": "TSG cost-flagged heat pumps and basements, but the Sustainable scoring category still rewards electrification, solar-readiness, and a high-performance envelope. Show electrification/solar-ready conceptually; keep basements out (slab-on-grade)."
+    },
+    "cincinnati_context": {
+      "predominant_styles": [
+        "Queen Anne",
+        "Tudor Revival",
+        "Craftsman",
+        "Colonial Revival"
+      ],
+      "common_exterior_features": [
+        "Covered front porch with columns",
+        "Front gable roof",
+        "Dormers",
+        "1-2 materials/textures/colors (brick, stucco, wood, lap, shingle, scallop)",
+        "Private entrances (often not centered)",
+        "Front yard / setback",
+        "Decorative soffits, cornices, vents",
+        "Box gutters",
+        "2.5 to 3 stories (three visual levels / attic)"
+      ]
+    },
+    "render_style": {
+      "medium": "Editorial architectural photography, photorealistic, 35mm lens, eye-level, soft overcast spring daylight, gentle realistic shadows, natural color, realistic materials, high detail",
+      "global_negative": "no text, no labels, no watermark, no signage, no people, no front-loaded garage, no driveway, no curb cut, no parking lot",
+      "aspect_default": "3:2 landscape (hero, streetscape); 4:3 acceptable; interiors may be 3:2 or 4:3",
+      "resolution_guidance": "Generate at the highest resolution your tool allows (minimum 2048 px on the long edge; 4K preferred). For a 300 dpi board, a hero placed ~22x13 in needs ~6600x3900 px - upscale as needed; ~200-300 dpi at placement is acceptable for digital jury review.",
+      "recommended_models": [
+        "Google Gemini 3 Pro Image (Nano Banana Pro)",
+        "OpenAI GPT Image 2",
+        "FLUX 1.1 Pro / FLUX 2"
+      ]
+    },
+    "svg_style": {
+      "background": "transparent (no background rect)",
+      "scale": "1 ft = 12 px for all plans and the section; site plan also 1 ft = 12 px (tall) or 1 ft = 9 px if space-constrained",
+      "fonts": "font-family ui-monospace, 'SF Mono', Menlo, monospace (self-contained, no web fonts)",
+      "ink": "#1f1f1f",
+      "exterior_walls": "filled poche rectangles in #2b2b2b, ~0.6 ft thick (about 7 px)",
+      "interior_walls": "stroke #1f1f1f, ~3 px",
+      "doors": "quarter-circle swing arc in #777 with a gap in the wall",
+      "windows": "thin double line within exterior walls; optional glazing tint #cce0ff",
+      "room_labels": "uppercase, ~12 px, fill #555, letter-spacing 0.5 px, centered; italic sq-ft subnote where given",
+      "dimension_strings": "thin #888 lines with tick marks and numeric labels (feet-inches, e.g. 16 ft-0 in shown as 16'-0\")",
+      "scale_bar": "include in every drawing: 0 / 5 / 10 ft with ticks",
+      "north_arrow": "site plan only, north = up",
+      "title_block": "bold title lower-left + 'SCHEMATIC - NOT FOR CONSTRUCTION'",
+      "orientation": "plans oriented with the STREET/PORCH at the BOTTOM, rear yard toward the top",
+      "viewbox_rule": "set viewBox with ~60 px margins for dimensions/labels; set width/height equal to the viewBox; XML comments must NOT contain double hyphens"
+    }
+  },
+  "shared_constraints": {
+    "table2_envelopes_max": {
+      "2-family": {
+        "lot_ft": [
+          25,
+          100
+        ],
+        "building_ft": [
+          16,
+          50
+        ],
+        "max_height_ft_to_roof_midpoint": 35
+      },
+      "3-family": {
+        "lot_ft": [
+          30,
+          100
+        ],
+        "building_ft": [
+          24,
+          50
+        ],
+        "max_height_ft_to_roof_midpoint": 35
+      },
+      "4-family": {
+        "lot_ft": [
+          28,
+          50
+        ],
+        "building_ft": [
+          28,
+          50
+        ],
+        "max_height_ft_to_roof_midpoint": 35,
+        "note": "Brief Table 2 lists the 4-family LOT as 40 ft wide x 100 ft deep and the BUILDING as 28 ft wide x 50 ft deep; the building max is the hard limit."
+      },
+      "_correction": "4-family lot is 40 x 100 ft (building 28 x 50 ft). See per-asset specs which use lot 40x100."
+    },
+    "site_rules": [
+      "No front-loaded garage (prohibited)",
+      "Parking and driveways NOT required (omit them)",
+      "Assume flat grade and standard municipal utilities",
+      "Assume sites are OUTSIDE overlay districts (Historic, Hillside, Urban Design); no variances granted",
+      "Reserve on-site space for trash and recycling carts",
+      "Slab-on-grade preferred (no basement) per TSG cost guidance",
+      "Front 6 ft of the 50 ft building depth is a covered porch; conditioned body is the remaining 44 ft"
+    ],
+    "drawing_conventions": "Conceptual, not construction-ready. No code analysis, structural, mechanical, or civil drawings required. Dimensions shown where helpful."
+  },
+  "assembly": {
+    "per_board": "Compose one 30x40 in landscape PDF per typology.",
+    "suggested_zones": [
+      "Top band: concept TITLE (anonymous) + one-line tagline + building-type tag (2/3/4-family)",
+      "Large hero render (upper area, dominant)",
+      "Streetscape render (supporting, near hero or along a side)",
+      "Row of floor plans (one per level) + site plan",
+      "Section (wide, near the plans)",
+      "Specs block: SF range, beds/baths per unit, total units, key materials",
+      "300-word concept narrative",
+      "Small scoring-aligned callouts (Contextual / Attainable / Scalable / Sustainable / Universal Design)"
+    ],
+    "rules": [
+      "single flattened PDF",
+      "<=25 MB",
+      "RGB",
+      "no identifying info",
+      "all content within the single board",
+      "fill out the separate Submission Form in Bonfire and DECLARE AI use"
+    ],
+    "html_to_pdf_note": "If assembling via HTML->PDF, design at the 40:30 aspect ratio and export at the highest reliable artboard size; keep text/SVG as vector and renders as compressed JPEG to stay under 25 MB."
+  },
+  "narratives_draft": {
+    "2-family": "PORCHLIGHT - A stacked two-family for Cincinnati's narrow lots. Porchlight fits the city's most common vacant parcel - the 25-foot lot - with a slender front-gable form that reads as a good neighbor on streets of Queen Anne and Craftsman homes. Two flats stack simply: a step-free, visitable one-bedroom on the ground floor and a two-bedroom-plus-attic above that borrows light and volume from the gable. A deep covered porch with two offset doors gives each household its own front-door identity and a place to sit on the street. Every dollar targets longevity, not luxury. Fiber-cement lap siding, a cedar-shingle gable accent, an architectural-shingle roof, box gutters, and fiberglass windows are the Technical Support Group's high-impact, low-cost palette - durable, low-maintenance, contextual. Slab-on-grade construction, stacked plumbing, a single repetitive structural bay, and a rectangular footprint make the house panel- or module-ready and easy for a small builder to price and repeat. Because the plan is tuned to the envelope rather than one site, the same kit drops onto thousands of Cincinnati lots and, with modest facade variation, never reads as repetitive. No front-loaded garage interrupts the porch line; bikes, carts, and trash tuck into a rear enclosure. The upper flat grows into its attic for a third bedroom as a family needs it; the ground flat is ready to age in place. Porchlight is missing-middle housing that is contextual, attainable, and scalable - a front porch, a gable, and a path to ownership, ready to build.",
+    "3-family": "STACKHOUSE - A narrow triplex for the 30-foot lot. (Draft to refine to <=300 words.) Three flats stack over a single shared stair behind one deep Cincinnati porch, reading as a tall, slender gable house rather than an apartment. A step-free two-bedroom anchors the ground floor; a matching two-bedroom sits above; a light-filled one-bedroom tucks into the top half-story under dormers. The same TSG palette - fiber-cement lap, shingle gable accent, architectural-shingle roof, fiberglass windows - keeps it durable and attainable, while stacked plumbing, a single structural bay, and slab-on-grade keep it buildable and repeatable. One plan, every common 30-foot lot, varied only by color.",
+    "4-family": "COURTSTACK - A house-scaled fourplex for the 40-foot lot. (Draft to refine to <=300 words.) Four flats hide inside a paired double-gable that holds the scale of a large Cincinnati house: two step-free ground-floor flats and two two-story flats above, all entered from one shared covered porch through four offset doors. Materials and structure follow the same attainable, repeatable kit; trash, bikes, and egress stairs tuck to the rear. Density that still reads as a home on the street - contextual, attainable, scalable."
+  }
+}

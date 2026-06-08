@@ -1,0 +1,81 @@
+{
+  "_what_this_is": "2-family \u00b7 interior \u2014 Interior - upper flat living/kitchen under the gable",
+  "id": "A-R3",
+  "file": "2-family-interior-render.json",
+  "board": "2-family",
+  "typology": "2-family",
+  "concept": "PORCHLIGHT",
+  "asset_type": "render",
+  "role": "interior",
+  "status": "optional",
+  "label": "Interior - upper flat living/kitchen under the gable",
+  "output": {
+    "path": "boards/2-family/renders/interior.jpg"
+  },
+  "generator": {
+    "type": "ai_image",
+    "aspect_ratio": "3:2 landscape",
+    "target_px": [
+      2304,
+      1536
+    ],
+    "style_ref": "design_system.render_style"
+  },
+  "prompt": "Photorealistic interior architectural visualization of a bright, simple open living-kitchen in the upper flat of a small two-family home, set under a gable ceiling with a dormer. Attainable, durable finishes: painted drywall, light luxury-vinyl-plank floors, mid-grade shaker cabinetry, quartz-look counter, simple pendant lights. Large divided-light fiberglass windows flooding the room with soft daylight; a glimpse of leafy Cincinnati street through the glass. Warm, livable, uncluttered, modest scale, high ceiling at the gable peak. Editorial interior photography, natural color, high detail. No people, no text, no watermark.",
+  "negative_prompt": "no text, no watermark, no people, no luxury/high-end finishes, no clutter",
+  "ai_policy": "AI use is permitted for idea generation, rendering, and text. Use sparingly and DECLARE how AI was used in the submission form. No points deducted for AI use.",
+  "style": {
+    "medium": "Editorial architectural photography, photorealistic, 35mm lens, eye-level, soft overcast spring daylight, gentle realistic shadows, natural color, realistic materials, high detail",
+    "global_negative": "no text, no labels, no watermark, no signage, no people, no front-loaded garage, no driveway, no curb cut, no parking lot",
+    "aspect_default": "3:2 landscape (hero, streetscape); 4:3 acceptable; interiors may be 3:2 or 4:3",
+    "resolution_guidance": "Generate at the highest resolution your tool allows (minimum 2048 px on the long edge; 4K preferred). For a 300 dpi board, a hero placed ~22x13 in needs ~6600x3900 px - upscale as needed; ~200-300 dpi at placement is acceptable for digital jury review.",
+    "recommended_models": [
+      "Google Gemini 3 Pro Image (Nano Banana Pro)",
+      "OpenAI GPT Image 2",
+      "FLUX 1.1 Pro / FLUX 2"
+    ]
+  },
+  "compliance": {
+    "table2_envelope_max": {
+      "lot_ft": [
+        25,
+        100
+      ],
+      "building_ft": [
+        16,
+        50
+      ],
+      "max_height_ft_to_roof_midpoint": 35
+    },
+    "must_fit_building_envelope": true,
+    "site_rules": [
+      "No front-loaded garage (prohibited)",
+      "Parking and driveways NOT required (omit them)",
+      "Assume flat grade and standard municipal utilities",
+      "Assume sites are OUTSIDE overlay districts (Historic, Hillside, Urban Design); no variances granted",
+      "Reserve on-site space for trash and recycling carts",
+      "Slab-on-grade preferred (no basement) per TSG cost guidance",
+      "Front 6 ft of the 50 ft building depth is a covered porch; conditioned body is the remaining 44 ft"
+    ],
+    "drawing_conventions": "Conceptual, not construction-ready. No code analysis, structural, mechanical, or civil drawings required. Dimensions shown where helpful."
+  },
+  "scores_supported": [
+    "attainable",
+    "universal_design_accessibility",
+    "creative"
+  ],
+  "board_quickref": {
+    "size_inches": [
+      40,
+      30
+    ],
+    "orientation": "landscape",
+    "dpi": 300,
+    "file_format": "single flattened PDF",
+    "max_file_size_mb": 25,
+    "anonymity": "NO names, logos, firm identifiers, or identifying info anywhere on the board or in the filename",
+    "filename_convention": "BuildReady_[BuildingType]_[Professional|Student]_[SubmissionName].pdf",
+    "submission_deadline": "2026-08-14T12:00:00-04:00"
+  },
+  "see_also": "00-shared-context.json"
+}

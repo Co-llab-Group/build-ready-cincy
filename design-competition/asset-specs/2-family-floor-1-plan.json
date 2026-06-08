@@ -1,0 +1,128 @@
+{
+  "_what_this_is": "2-family \u00b7 floor_plan \u2014 LEVEL 1 - LOWER FLAT - 1 BR / 1 BA - +/-740 SF",
+  "id": "A-D2",
+  "file": "2-family-floor-1-plan.json",
+  "board": "2-family",
+  "typology": "2-family",
+  "asset_type": "svg_drawing",
+  "drawing_type": "floor_plan",
+  "level": 1,
+  "status": "draft_exists",
+  "label": "LEVEL 1 - LOWER FLAT - 1 BR / 1 BA - +/-740 SF",
+  "output": {
+    "path": "boards/2-family/drawings/floor-1.svg"
+  },
+  "draft_path": "boards/2-family/drawings/floor-1.svg",
+  "generator": {
+    "type": "svg",
+    "scale": "1 ft = 12 px",
+    "viewBox": [
+      340,
+      760
+    ],
+    "style_ref": "design_system.svg_style"
+  },
+  "program": {
+    "envelope_ft": [
+      16,
+      50
+    ],
+    "rooms": [
+      {
+        "name": "COVERED PORCH",
+        "note": "front 6 ft x 16 ft, two columns, two offset front doors (LOWER FLAT entry + STAIR HALL entry); NO-STEP ENTRY"
+      },
+      {
+        "name": "STAIR HALL",
+        "note": "straight-run stair along east side ~3 ft x 12 ft, UP arrow; shared circulation to upper flat"
+      },
+      {
+        "name": "LIVING / KITCHEN",
+        "note": "open, across the front with large windows"
+      },
+      {
+        "name": "DINING"
+      },
+      {
+        "name": "BATH",
+        "approx_ft": [
+          5,
+          8
+        ]
+      },
+      {
+        "name": "BEDROOM",
+        "note": "rear, with closet"
+      },
+      {
+        "name": "LAUNDRY / MECH",
+        "note": "closet; rear door to patio"
+      }
+    ],
+    "must_label": [
+      "LOWER FLAT 1 BR / 1 BA +/-740 SF",
+      "NO-STEP ENTRY",
+      "16 ft width",
+      "50 ft depth (incl porch)"
+    ]
+  },
+  "style": {
+    "background": "transparent (no background rect)",
+    "scale": "1 ft = 12 px for all plans and the section; site plan also 1 ft = 12 px (tall) or 1 ft = 9 px if space-constrained",
+    "fonts": "font-family ui-monospace, 'SF Mono', Menlo, monospace (self-contained, no web fonts)",
+    "ink": "#1f1f1f",
+    "exterior_walls": "filled poche rectangles in #2b2b2b, ~0.6 ft thick (about 7 px)",
+    "interior_walls": "stroke #1f1f1f, ~3 px",
+    "doors": "quarter-circle swing arc in #777 with a gap in the wall",
+    "windows": "thin double line within exterior walls; optional glazing tint #cce0ff",
+    "room_labels": "uppercase, ~12 px, fill #555, letter-spacing 0.5 px, centered; italic sq-ft subnote where given",
+    "dimension_strings": "thin #888 lines with tick marks and numeric labels (feet-inches, e.g. 16 ft-0 in shown as 16'-0\")",
+    "scale_bar": "include in every drawing: 0 / 5 / 10 ft with ticks",
+    "north_arrow": "site plan only, north = up",
+    "title_block": "bold title lower-left + 'SCHEMATIC - NOT FOR CONSTRUCTION'",
+    "orientation": "plans oriented with the STREET/PORCH at the BOTTOM, rear yard toward the top",
+    "viewbox_rule": "set viewBox with ~60 px margins for dimensions/labels; set width/height equal to the viewBox; XML comments must NOT contain double hyphens"
+  },
+  "compliance": {
+    "table2_envelope_max": {
+      "lot_ft": [
+        25,
+        100
+      ],
+      "building_ft": [
+        16,
+        50
+      ],
+      "max_height_ft_to_roof_midpoint": 35
+    },
+    "must_fit_building_envelope": true,
+    "site_rules": [
+      "No front-loaded garage (prohibited)",
+      "Parking and driveways NOT required (omit them)",
+      "Assume flat grade and standard municipal utilities",
+      "Assume sites are OUTSIDE overlay districts (Historic, Hillside, Urban Design); no variances granted",
+      "Reserve on-site space for trash and recycling carts",
+      "Slab-on-grade preferred (no basement) per TSG cost guidance",
+      "Front 6 ft of the 50 ft building depth is a covered porch; conditioned body is the remaining 44 ft"
+    ],
+    "drawing_conventions": "Conceptual, not construction-ready. No code analysis, structural, mechanical, or civil drawings required. Dimensions shown where helpful."
+  },
+  "scores_supported": [
+    "attainable",
+    "universal_design_accessibility"
+  ],
+  "board_quickref": {
+    "size_inches": [
+      40,
+      30
+    ],
+    "orientation": "landscape",
+    "dpi": 300,
+    "file_format": "single flattened PDF",
+    "max_file_size_mb": 25,
+    "anonymity": "NO names, logos, firm identifiers, or identifying info anywhere on the board or in the filename",
+    "filename_convention": "BuildReady_[BuildingType]_[Professional|Student]_[SubmissionName].pdf",
+    "submission_deadline": "2026-08-14T12:00:00-04:00"
+  },
+  "see_also": "00-shared-context.json"
+}

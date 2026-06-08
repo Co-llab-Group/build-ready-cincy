@@ -1,0 +1,87 @@
+{
+  "_what_this_is": "4-family \u00b7 hero \u2014 Hero - three-quarter street view",
+  "id": "C-R1",
+  "file": "4-family-hero-render.json",
+  "board": "4-family",
+  "typology": "4-family",
+  "concept": "COURTSTACK",
+  "asset_type": "render",
+  "role": "hero",
+  "status": "to_generate",
+  "label": "Hero - three-quarter street view",
+  "output": {
+    "path": "boards/4-family/renders/hero.jpg"
+  },
+  "generator": {
+    "type": "ai_image",
+    "aspect_ratio": "3:2 landscape",
+    "target_px": [
+      2304,
+      1536
+    ],
+    "style_ref": "design_system.render_style"
+  },
+  "prompt": "Photorealistic architectural visualization, three-quarter front view at eye level of a four-family 'missing middle' infill building on a 40-foot-wide urban lot in a Cincinnati neighborhood. A 2.5-story form about 28 feet wide at the street, expressed as a PAIRED / DOUBLE front-gable to keep neighborhood scale, holding four flats (two single-level ground-floor flats and two upper two-story flats). Fiber-cement lap siding in soft sage on one gable and warm white on the other; cedar-shingle accents in the gable peaks; crisp painted trim; architectural asphalt shingle roofs; box gutters; decorative cornice and soffit. One deep covered front porch spanning the full facade with simple square wood columns; FOUR offset private entry doors grouped in two pairs. Generous divided-light fiberglass windows for daylight; small gable dormers. Modest planted front gardens, level no-step walkways, mature street tree, early-1900s Cincinnati houses softly out of focus behind. No driveway and no front-loaded garage. Soft overcast spring daylight, realistic materials, high detail, natural color.",
+  "negative_prompt": "no text, no labels, no watermark, no signage, no people, no front-loaded garage, no driveway, no curb cut, no large apartment-block look, no vinyl siding, no flat roof",
+  "must_show": [
+    "paired double-gable ~28 ft wide reading at house scale",
+    "single deep porch with four entries in two pairs",
+    "two-color fiber-cement + shingle accents",
+    "no garage/driveway"
+  ],
+  "ai_policy": "AI use is permitted for idea generation, rendering, and text. Use sparingly and DECLARE how AI was used in the submission form. No points deducted for AI use.",
+  "style": {
+    "medium": "Editorial architectural photography, photorealistic, 35mm lens, eye-level, soft overcast spring daylight, gentle realistic shadows, natural color, realistic materials, high detail",
+    "global_negative": "no text, no labels, no watermark, no signage, no people, no front-loaded garage, no driveway, no curb cut, no parking lot",
+    "aspect_default": "3:2 landscape (hero, streetscape); 4:3 acceptable; interiors may be 3:2 or 4:3",
+    "resolution_guidance": "Generate at the highest resolution your tool allows (minimum 2048 px on the long edge; 4K preferred). For a 300 dpi board, a hero placed ~22x13 in needs ~6600x3900 px - upscale as needed; ~200-300 dpi at placement is acceptable for digital jury review.",
+    "recommended_models": [
+      "Google Gemini 3 Pro Image (Nano Banana Pro)",
+      "OpenAI GPT Image 2",
+      "FLUX 1.1 Pro / FLUX 2"
+    ]
+  },
+  "compliance": {
+    "table2_envelope_max": {
+      "lot_ft": [
+        40,
+        100
+      ],
+      "building_ft": [
+        28,
+        50
+      ],
+      "max_height_ft_to_roof_midpoint": 35
+    },
+    "must_fit_building_envelope": true,
+    "site_rules": [
+      "No front-loaded garage (prohibited)",
+      "Parking and driveways NOT required (omit them)",
+      "Assume flat grade and standard municipal utilities",
+      "Assume sites are OUTSIDE overlay districts (Historic, Hillside, Urban Design); no variances granted",
+      "Reserve on-site space for trash and recycling carts",
+      "Slab-on-grade preferred (no basement) per TSG cost guidance",
+      "Front 6 ft of the 50 ft building depth is a covered porch; conditioned body is the remaining 44 ft"
+    ],
+    "drawing_conventions": "Conceptual, not construction-ready. No code analysis, structural, mechanical, or civil drawings required. Dimensions shown where helpful."
+  },
+  "scores_supported": [
+    "contextual",
+    "creative",
+    "scalable"
+  ],
+  "board_quickref": {
+    "size_inches": [
+      40,
+      30
+    ],
+    "orientation": "landscape",
+    "dpi": 300,
+    "file_format": "single flattened PDF",
+    "max_file_size_mb": 25,
+    "anonymity": "NO names, logos, firm identifiers, or identifying info anywhere on the board or in the filename",
+    "filename_convention": "BuildReady_[BuildingType]_[Professional|Student]_[SubmissionName].pdf",
+    "submission_deadline": "2026-08-14T12:00:00-04:00"
+  },
+  "see_also": "00-shared-context.json"
+}
