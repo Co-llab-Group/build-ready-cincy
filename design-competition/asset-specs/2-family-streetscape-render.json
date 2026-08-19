@@ -7,12 +7,13 @@
   "concept": "PORCHLIGHT",
   "asset_type": "render",
   "role": "streetscape_scalable",
-  "status": "draft_exists",
+  "status": "final_candidate",
   "label": "Streetscape - one plan, three facades (scalability)",
   "output": {
-    "path": "boards/2-family/renders/streetscape.jpg"
+    "path": "boards/2-family/renders/streetscape-paired-doors-v3.png"
   },
   "draft_path": "boards/2-family/renders/streetscape.jpg",
+  "refinement_prompt": "boards/2-family/ai-drawings/PROMPTS.md#streetscape-paired-door-correction",
   "generator": {
     "type": "ai_image",
     "aspect_ratio": "3:2 landscape",

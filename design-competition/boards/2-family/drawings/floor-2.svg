@@ -1,162 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="340" height="700"
-     viewBox="0 0 340 700"
-     font-family="ui-monospace, 'SF Mono', Menlo, monospace">
-
-  <!-- ============================================================
-       LEVEL 2 — UPPER FLAT (1 of 2)  |  1 ft = 12 px
-       Level 2 footprint: 16 ft wide x 44 ft deep (no porch at this level)
-       -> 192 px wide x 528 px deep
-       Drawing origin: exterior NW corner at (74, 60)
-       STREET / FRONT = BOTTOM  (y increases northward)
-
-       Key Y coords:
-         y=588  = front (south) wall of Level 2
-         y= 60  = rear (north) wall
-       Key X:
-         x= 74  = west ext wall
-         x=266  = east ext wall
-
-       NOTE: stair from Level 1 arrives at south-east corner.
-             Second stair continues UP to attic from same zone.
-  ============================================================ -->
-
-  <!-- ===================== EXTERIOR WALLS ===================== -->
-  <rect x="74" y="60" width="7" height="528" fill="#2b2b2b"/>   <!-- west -->
-  <rect x="259" y="60" width="7" height="528" fill="#2b2b2b"/>   <!-- east -->
-  <rect x="74" y="60" width="192" height="7" fill="#2b2b2b"/>    <!-- north (rear) -->
-  <rect x="74" y="581" width="192" height="7" fill="#2b2b2b"/>   <!-- south (front) -->
-
-  <!-- ===================== STAIR ZONE (east, 3 ft wide) ===================== -->
-  <!-- Stair partition at x=223, from y=437 (north end) to y=581 (south face) -->
-  <line x1="223" y1="437" x2="223" y2="581" stroke="#1f1f1f" stroke-width="3"/>
-  <!-- top wall of stair zone -->
-  <rect x="223" y="437" width="43" height="3" fill="#1f1f1f"/>
-  <!-- stair treads (UP portion going to attic - in same shaft) -->
-  <line x1="223" y1="449" x2="259" y2="449" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="461" x2="259" y2="461" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="473" x2="259" y2="473" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="485" x2="259" y2="485" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="497" x2="259" y2="497" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="509" x2="259" y2="509" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="521" x2="259" y2="521" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="533" x2="259" y2="533" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="545" x2="259" y2="545" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="557" x2="259" y2="557" stroke="#888" stroke-width="0.7"/>
-  <line x1="223" y1="569" x2="259" y2="569" stroke="#888" stroke-width="0.7"/>
-  <text x="241" y="496" text-anchor="middle" font-size="8" fill="#555">STAIR</text>
-  <text x="241" y="508" text-anchor="middle" font-size="7" fill="#777">DN ↓ / UP ↑</text>
-  <text x="241" y="520" text-anchor="middle" font-size="7" fill="#777">TO ATTIC</text>
-
-  <!-- ===================== INTERIOR PARTITIONS ===================== -->
-  <!-- Main east-west partition dividing front living zone from rear bedroom zone
-       at y=365 (about 18 ft from front, or 26 ft from rear) -->
-  <rect x="81" y="365" width="178" height="3" fill="#1f1f1f"/>
-
-  <!-- HALF BATH near stair, front zone, east side
-       3x5 ft -> 36x60 px, x=187 to 223, y=521 to 581 (5 ft = 60 px) -->
-  <rect x="187" y="521" width="36" height="60" fill="none" stroke="#1f1f1f" stroke-width="2"/>
-  <!-- toilet -->
-  <ellipse cx="205" cy="532" rx="7" ry="9" fill="none" stroke="#888" stroke-width="0.8"/>
-  <rect x="198" y="521" width="14" height="8" fill="none" stroke="#888" stroke-width="0.8" rx="2"/>
-  <!-- sink -->
-  <rect x="187" y="542" width="12" height="10" fill="none" stroke="#888" stroke-width="0.8" rx="2"/>
-  <!-- half bath door -->
-  <rect x="184" y="521" width="3" height="24" fill="#f5f5f5"/>
-  <path d="M 187 521 A 24 24 0 0 1 187 545" fill="none" stroke="#777" stroke-width="0.8"/>
-  <text x="205" y="565" text-anchor="middle" font-size="8" fill="#555">HALF</text>
-  <text x="205" y="575" text-anchor="middle" font-size="8" fill="#555">BATH</text>
-
-  <!-- FULL BATH ~5x8 ft -> 60x96 px
-       East side rear zone: x=163 to 223, y=269 to 365 (8 ft = 96 px) -->
-  <rect x="163" y="269" width="60" height="96" fill="none" stroke="#1f1f1f" stroke-width="2"/>
-  <!-- toilet -->
-  <ellipse cx="185" cy="278" rx="7" ry="9" fill="none" stroke="#888" stroke-width="0.8"/>
-  <rect x="178" y="269" width="14" height="8" fill="none" stroke="#888" stroke-width="0.8" rx="2"/>
-  <!-- sink -->
-  <rect x="205" y="269" width="14" height="12" fill="none" stroke="#888" stroke-width="0.8" rx="3"/>
-  <!-- tub -->
-  <rect x="163" y="309" width="24" height="52" fill="none" stroke="#888" stroke-width="0.8" rx="3"/>
-  <!-- bath door -->
-  <rect x="163" y="341" width="3" height="24" fill="#f5f5f5"/>
-  <path d="M 163 341 A 24 24 0 0 0 187 341" fill="none" stroke="#777" stroke-width="0.8"/>
-  <text x="193" y="318" text-anchor="middle" font-size="8" fill="#555">FULL</text>
-  <text x="193" y="328" text-anchor="middle" font-size="8" fill="#555">BATH</text>
-  <text x="193" y="338" text-anchor="middle" font-size="7" fill="#777">5' × 8'</text>
-
-  <!-- West side of bath zone = corridor/hallway partition at x=163 -->
-  <line x1="163" y1="269" x2="163" y2="365" stroke="#1f1f1f" stroke-width="3"/>
-  <!-- North wall of bath zone at y=269 (full width) -->
-  <rect x="81" y="269" width="178" height="3" fill="#1f1f1f"/>
-
-  <!-- BEDROOM 1 at rear, west side: x=81 to 163, y=67 to 269 (13.5 ft x 16.8 ft) -->
-  <!-- Closet for Bedroom 1: x=81 to 163, y=67 to 139 (6 ft) -->
-  <line x1="81" y1="139" x2="163" y2="139" stroke="#1f1f1f" stroke-width="2"/>
-  <text x="122" y="107" text-anchor="middle" font-size="8" fill="#555">CLOSET</text>
-
-  <!-- Bedroom 1 label -->
-  <text x="122" y="197" text-anchor="middle" font-size="9" fill="#555" letter-spacing="0.5px">BEDROOM 1</text>
-  <text x="122" y="210" text-anchor="middle" font-size="8" fill="#777">~10' × 14'</text>
-  <!-- bed symbol -->
-  <rect x="84" y="143" width="72" height="48" fill="none" stroke="#aaa" stroke-width="0.8"/>
-  <line x1="84" y1="163" x2="156" y2="163" stroke="#aaa" stroke-width="0.8"/>
-
-  <!-- East rear zone (hall/storage): x=163 to 259, y=67 to 269 -->
-  <!-- label as hall -->
-  <text x="211" y="175" text-anchor="middle" font-size="8" fill="#555">HALL /</text>
-  <text x="211" y="187" text-anchor="middle" font-size="8" fill="#555">STORAGE</text>
-
-  <!-- bedroom 1 door in south wall of bedroom at y=269 -->
-  <rect x="117" y="266" width="3" height="30" fill="#f5f5f5"/>
-  <path d="M 117 269 A 30 30 0 0 1 147 269" fill="none" stroke="#777" stroke-width="0.8"/>
-
-  <!-- LIVING / KITCHEN — front zone, west of stair and half bath
-       x=81 to 187, y=365 to 581 = ~8.8 ft wide x 18 ft deep -->
-  <text x="134" y="466" text-anchor="middle" font-size="9" fill="#555" letter-spacing="0.5px">LIVING /</text>
-  <text x="134" y="478" text-anchor="middle" font-size="9" fill="#555" letter-spacing="0.5px">KITCHEN</text>
-
-  <!-- light dashed divide between living and dining within front zone -->
-  <line x1="81" y1="485" x2="187" y2="485" stroke="#1f1f1f" stroke-width="1.2" stroke-dasharray="5,3"/>
-  <text x="134" y="532" text-anchor="middle" font-size="9" fill="#555" letter-spacing="0.5px">DINING</text>
-
-  <!-- ===================== WINDOWS ===================== -->
-  <!-- Front windows in south wall (y=581) -->
-  <rect x="95" y="581" width="28" height="7" fill="#cce0ff" stroke="#888" stroke-width="0.6"/>
-  <line x1="109" y1="581" x2="109" y2="588" stroke="#888" stroke-width="0.5"/>
-  <rect x="145" y="581" width="28" height="7" fill="#cce0ff" stroke="#888" stroke-width="0.6"/>
-  <line x1="159" y1="581" x2="159" y2="588" stroke="#888" stroke-width="0.5"/>
-  <!-- Rear window -->
-  <rect x="100" y="60" width="36" height="7" fill="#cce0ff" stroke="#888" stroke-width="0.6"/>
-  <line x1="118" y1="60" x2="118" y2="67" stroke="#888" stroke-width="0.5"/>
-
-  <!-- ===================== DIMENSIONS ===================== -->
-  <!-- Width: 16'-0" at bottom -->
-  <line x1="74" y1="637" x2="266" y2="637" stroke="#888" stroke-width="0.8"/>
-  <line x1="74" y1="632" x2="74" y2="642" stroke="#888" stroke-width="0.8"/>
-  <line x1="266" y1="632" x2="266" y2="642" stroke="#888" stroke-width="0.8"/>
-  <text x="170" y="651" text-anchor="middle" font-size="10" fill="#555">16'-0"</text>
-
-  <!-- Depth: 44'-0" on left -->
-  <line x1="48" y1="60" x2="48" y2="588" stroke="#888" stroke-width="0.8"/>
-  <line x1="43" y1="60" x2="53" y2="60" stroke="#888" stroke-width="0.8"/>
-  <line x1="43" y1="588" x2="53" y2="588" stroke="#888" stroke-width="0.8"/>
-  <text x="30" y="328" text-anchor="middle" font-size="10" fill="#555"
-        transform="rotate(-90,30,328)">44'-0"</text>
-
-  <!-- ===================== SCALE BAR ===================== -->
-  <g transform="translate(74,672)">
-    <line x1="0" y1="0" x2="120" y2="0" stroke="#1f1f1f" stroke-width="1.2"/>
-    <line x1="0" y1="-5" x2="0" y2="5" stroke="#1f1f1f" stroke-width="1.2"/>
-    <line x1="60" y1="-4" x2="60" y2="4" stroke="#1f1f1f" stroke-width="1.2"/>
-    <line x1="120" y1="-5" x2="120" y2="5" stroke="#1f1f1f" stroke-width="1.2"/>
-    <text x="0" y="14" text-anchor="middle" font-size="9" fill="#333">0</text>
-    <text x="60" y="14" text-anchor="middle" font-size="9" fill="#333">5'</text>
-    <text x="120" y="14" text-anchor="middle" font-size="9" fill="#333">10'</text>
-  </g>
-
-  <!-- ===================== TITLE ===================== -->
-  <text x="74" y="662" font-size="12" font-weight="bold" fill="#1f1f1f" letter-spacing="0.5px">LEVEL 2 — UPPER FLAT (1 OF 2) · ±760 SF</text>
-  <text x="74" y="693" font-size="9" fill="#555">SCHEMATIC PLAN · 1 ft = 12 px · NOT FOR CONSTRUCTION</text>
-
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="760" viewBox="0 0 360 760" role="img" aria-labelledby="svg-title"><title id="svg-title">LEVEL 2 - UPPER FLAT</title>
+<style>
+  .wall { fill:none; stroke:#20201f; stroke-width:8; stroke-linejoin:miter; }
+  .iw { fill:none; stroke:#20201f; stroke-width:3; }
+  .thin { fill:none; stroke:#77736c; stroke-width:1.5; }
+  .dash { fill:none; stroke:#77736c; stroke-width:1.5; stroke-dasharray:7 5; }
+  .window { fill:none; stroke:#6f9baa; stroke-width:2; }
+  .room { font:600 11px ui-monospace,'SF Mono',Menlo,monospace; fill:#393733; letter-spacing:.55px; }
+  .note { font:9px ui-monospace,'SF Mono',Menlo,monospace; fill:#69645c; letter-spacing:.25px; }
+  .tiny { font:8px ui-monospace,'SF Mono',Menlo,monospace; fill:#69645c; }
+  .dim { font:9px ui-monospace,'SF Mono',Menlo,monospace; fill:#69645c; }
+  .title { font:700 14px ui-monospace,'SF Mono',Menlo,monospace; fill:#20201f; letter-spacing:.5px; }
+  .subtitle { font:9px ui-monospace,'SF Mono',Menlo,monospace; fill:#9c3b2e; letter-spacing:.65px; }
+  .zone-lower { fill:#9c3b2e; fill-opacity:.08; }
+  .zone-upper { fill:#35635f; fill-opacity:.08; }
+  .wet { fill:#b9d8e3; fill-opacity:.22; }
+  .stair { fill:#35635f; fill-opacity:.12; stroke:#35635f; stroke-width:1.5; }
+  .storage { fill:#9c3b2e; fill-opacity:.06; }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#35635f"/></marker></defs><rect width="360" height="760" fill="#fff"/><rect x="84" y="74" width="192" height="528" class="wall" /><line x1="84" y1="49" x2="276" y2="49" class="thin" /><line x1="84" y1="44" x2="84" y2="54" class="thin" /><line x1="276" y1="44" x2="276" y2="54" class="thin" /><text x="180" y="43" class="dim" text-anchor="middle"><tspan x="180" dy="0">16&#x27;-0&quot;</tspan></text><line x1="303" y1="74" x2="303" y2="602" class="thin" /><line x1="298" y1="74" x2="308" y2="74" class="thin" /><line x1="298" y1="602" x2="308" y2="602" class="thin" /><text x="313" y="338" class="dim" transform="rotate(90 313 338)" text-anchor="middle">44&#x27;-0&quot; CONDITIONED</text><text x="35" y="714" class="title" text-anchor="start"><tspan x="35" dy="0">LEVEL 2 - UPPER FLAT</tspan></text><text x="325" y="732" class="subtitle" text-anchor="end"><tspan x="325" dy="0">LEVEL 1 OF UPPER / APPROX. 704 SF</tspan></text><line x1="35" y1="690" x2="155" y2="690" class="thin" stroke="#20201f" stroke-width="2"/><line x1="35" y1="685" x2="35" y2="695" class="thin" /><line x1="95" y1="685" x2="95" y2="695" class="thin" /><line x1="155" y1="685" x2="155" y2="695" class="thin" /><text x="35" y="705" class="tiny" text-anchor="middle"><tspan x="35" dy="0">0</tspan></text><text x="95" y="705" class="tiny" text-anchor="middle"><tspan x="95" dy="0">5</tspan></text><text x="155" y="705" class="tiny" text-anchor="middle"><tspan x="155" dy="0">10 FT</tspan></text><rect x="88" y="78" width="184" height="520" class="zone-upper" stroke="none"/><line x1="216" y1="74" x2="216" y2="224" class="iw" /><line x1="84" y1="224" x2="216" y2="224" class="iw" /><line x1="84" y1="326" x2="276" y2="326" class="iw" /><line x1="144" y1="224" x2="144" y2="326" class="iw" /><line x1="186" y1="224" x2="186" y2="326" class="iw" /><line x1="216" y1="224" x2="216" y2="326" class="iw" /><rect x="88" y="228" width="56" height="94" class="wet" stroke="none"/><rect x="144" y="228" width="42" height="94" class="wet" stroke="none"/><rect x="186" y="228" width="30" height="94" class="wet" stroke="none"/><rect x="222" y="440" width="48" height="162" class="stair" /><line x1="222" y1="453.5" x2="270" y2="453.5" class="thin" /><line x1="222" y1="467" x2="270" y2="467" class="thin" /><line x1="222" y1="480.5" x2="270" y2="480.5" class="thin" /><line x1="222" y1="494" x2="270" y2="494" class="thin" /><line x1="222" y1="507.5" x2="270" y2="507.5" class="thin" /><line x1="222" y1="521" x2="270" y2="521" class="thin" /><line x1="222" y1="534.5" x2="270" y2="534.5" class="thin" /><line x1="222" y1="548" x2="270" y2="548" class="thin" /><line x1="222" y1="561.5" x2="270" y2="561.5" class="thin" /><line x1="222" y1="575" x2="270" y2="575" class="thin" /><line x1="222" y1="588.5" x2="270" y2="588.5" class="thin" /><line x1="246" y1="452" x2="246" y2="587" class="thin" stroke="#35635f" marker-end="url(#arrow)"/><text x="246" y="458" class="note" text-anchor="middle"><tspan x="246" dy="0">UP</tspan></text><line x1="222" y1="440" x2="222" y2="602" class="iw" /><line x1="222" y1="443" x2="222" y2="477" class="thin" stroke="white" stroke-width="6"/><line x1="222" y1="445" x2="192" y2="445" class="thin" /><path d="M 192 445 A 30 30 0 0 1 222 475" class="thin"/><text x="146" y="136" class="room" text-anchor="middle"><tspan x="146" dy="0">BEDROOM 1</tspan><tspan x="146" dy="12">11&#x27;-0&quot; x 12&#x27;-6&quot;</tspan></text><text x="246" y="138" class="note" text-anchor="middle"><tspan x="246" dy="0">HALL</tspan><tspan x="246" dy="12">BED ACCESS</tspan></text><text x="114" y="266" class="room" text-anchor="middle"><tspan x="114" dy="0">FULL BATH</tspan><tspan x="114" dy="12">5&#x27; x 8&#x27;-6&quot;</tspan></text><text x="165" y="262" class="room" text-anchor="middle"><tspan x="165" dy="0">POWDER</tspan><tspan x="165" dy="12">3&#x27;-6&quot;</tspan></text><text x="201" y="262" class="room" text-anchor="middle"><tspan x="201" dy="0">W/D</tspan><tspan x="201" dy="12">CL.</tspan></text><text x="240" y="266" class="room" text-anchor="middle"><tspan x="240" dy="0">HALL</tspan></text><text x="166" y="408" class="room" text-anchor="middle"><tspan x="166" dy="0">OPEN LIVING</tspan><tspan x="166" dy="12">+ KITCHEN / DINING</tspan></text><text x="246" y="530" class="tiny" text-anchor="middle"><tspan x="246" dy="0">TO ATTIC</tspan><tspan x="246" dy="12">36&quot; CLEAR</tspan></text><text x="188" y="444" class="tiny" text-anchor="middle"><tspan x="188" dy="0">ENTRY FROM</tspan><tspan x="188" dy="12">LEVEL 1</tspan></text><line x1="126" y1="74" x2="174" y2="74" class="thin" stroke="white" stroke-width="10"/><line x1="126" y1="72" x2="174" y2="72" class="window" /><line x1="126" y1="76" x2="174" y2="76" class="window" /><line x1="84" y1="129" x2="84" y2="171" class="thin" stroke="white" stroke-width="10"/><line x1="82" y1="129" x2="82" y2="171" class="window" /><line x1="86" y1="129" x2="86" y2="171" class="window" /><line x1="276" y1="129" x2="276" y2="171" class="thin" stroke="white" stroke-width="10"/><line x1="274" y1="129" x2="274" y2="171" class="window" /><line x1="278" y1="129" x2="278" y2="171" class="window" /><line x1="126" y1="602" x2="172" y2="602" class="thin" stroke="white" stroke-width="10"/><line x1="126" y1="600" x2="172" y2="600" class="window" /><line x1="126" y1="604" x2="172" y2="604" class="window" /><line x1="186" y1="602" x2="232" y2="602" class="thin" stroke="white" stroke-width="10"/><line x1="186" y1="600" x2="232" y2="600" class="window" /><line x1="186" y1="604" x2="232" y2="604" class="window" /><line x1="216" y1="177" x2="216" y2="211" class="thin" stroke="white" stroke-width="6"/><line x1="216" y1="179" x2="186" y2="179" class="thin" /><path d="M 186 179 A 30 30 0 0 1 216 209" class="thin"/><line x1="100" y1="326" x2="132" y2="326" class="thin" stroke="white" stroke-width="6"/><line x1="102" y1="326" x2="102" y2="354" class="thin" /><path d="M 102 354 A 28 28 0 0 1 130 326" class="thin"/><line x1="149" y1="326" x2="179" y2="326" class="thin" stroke="white" stroke-width="6"/><line x1="151" y1="326" x2="151" y2="352" class="thin" /><path d="M 151 352 A 26 26 0 0 1 177 326" class="thin"/><line x1="186" y1="326" x2="214" y2="326" class="thin" stroke="white" stroke-width="6"/><line x1="188" y1="326" x2="188" y2="350" class="thin" /><path d="M 188 350 A 24 24 0 0 1 212 326" class="thin"/><line x1="227" y1="326" x2="259" y2="326" class="thin" stroke="white" stroke-width="6"/><line x1="229" y1="326" x2="229" y2="354" class="thin" /><path d="M 229 354 A 28 28 0 0 1 257 326" class="thin"/><rect x="92" y="187" width="42" height="34" class="thin" /><text x="113" y="208" class="tiny" text-anchor="middle"><tspan x="113" dy="0">CLOSET</tspan></text><text x="35" y="653" class="tiny" text-anchor="start"><tspan x="35" dy="0">STACKED WET CORE</tspan><tspan x="35" dy="10">ALIGNS WITH LEVEL 1</tspan><tspan x="35" dy="10">ONE-HOUR UNIT SEPARATION</tspan></text></svg>

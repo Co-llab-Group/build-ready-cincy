@@ -6,7 +6,7 @@
   "typology": "4-family",
   "asset_type": "svg_drawing",
   "drawing_type": "section",
-  "status": "to_generate",
+  "status": "generated",
   "label": "TRANSVERSE + LONGITUDINAL SECTION",
   "output": {
     "path": "boards/4-family/drawings/section.svg"

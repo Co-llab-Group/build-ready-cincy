@@ -1,18 +1,19 @@
 {
-  "_what_this_is": "2-family \u00b7 floor_plan \u2014 ATTIC HALF-STORY - UPPER FLAT (2 of 2) - +/-390 SF",
+  "_what_this_is": "2-family \u00b7 floor_plan \u2014 ATTIC HALF-STORY - UPPER FLAT (2 of 2) - APPROX. 278 USABLE SF",
   "id": "A-D4",
   "file": "2-family-attic-plan.json",
   "board": "2-family",
   "typology": "2-family",
-  "asset_type": "svg_drawing",
+  "asset_type": "ai_generated_drawing_from_geometry_reference",
   "drawing_type": "floor_plan",
   "level": "attic_half_story",
-  "status": "draft_exists",
-  "label": "ATTIC HALF-STORY - UPPER FLAT (2 of 2) - +/-390 SF",
+  "status": "final_candidate",
+  "label": "ATTIC HALF-STORY - UPPER FLAT (2 of 2) - APPROX. 278 USABLE SF",
   "output": {
-    "path": "boards/2-family/drawings/attic.svg"
+    "path": "boards/2-family/ai-drawings/attic.png"
   },
-  "draft_path": "boards/2-family/drawings/attic.svg",
+  "geometry_reference": "boards/2-family/drawings/attic.svg",
+  "prompt_package": "boards/2-family/ai-drawings/PROMPTS.md",
   "generator": {
     "type": "svg",
     "scale": "1 ft = 12 px",
@@ -23,31 +24,32 @@
     "style_ref": "design_system.svg_style"
   },
   "program": {
-    "usable_ft": [
-      16,
+    "usable_between_knee_walls_ft": [
+      10,
       32
     ],
+    "usable_area_sf": 278,
     "rooms": [
       {
         "name": "BEDROOM 2",
-        "note": "front, under gable + dormer"
+        "note": "rear, with directly operable rear-gable emergency-escape window"
       },
       {
         "name": "CLOSET",
-        "note": "walk-in"
+        "note": "inside bedroom"
       },
       {
         "name": "STORAGE (KNEE WALL)",
         "note": "dashed knee walls inset ~3 ft each side, hatched beyond"
       },
       {
-        "name": "STAIR LANDING",
-        "note": "arrives from Level 2"
+        "name": "STAIR LANDING / PRIVACY HALL",
+        "note": "arrives from Level 2 at front-right; privacy door separates landing from bedroom; side stair dormer covers stair and landing for 6 ft 8 in minimum headroom"
       }
     ],
     "must_label": [
-      "ATTIC HALF-STORY - UPPER FLAT (2 of 2) +/-390 SF",
-      "2.5-STORY - UPPER FLAT TOTAL 2 BR / 1.5 BA +/-1,150 SF",
+      "ATTIC HALF-STORY - UPPER FLAT (2 of 2) APPROX. 278 USABLE SF",
+      "2.5-STORY - UPPER FLAT TOTAL 2 BR / 1.5 BA APPROX. 1,036 SF",
       "3 ft knee wall"
     ]
   },

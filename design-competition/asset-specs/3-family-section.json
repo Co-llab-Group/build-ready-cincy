@@ -6,7 +6,7 @@
   "typology": "3-family",
   "asset_type": "svg_drawing",
   "drawing_type": "section",
-  "status": "to_generate",
+  "status": "generated",
   "label": "LONGITUDINAL SECTION",
   "output": {
     "path": "boards/3-family/drawings/section.svg"

@@ -1,17 +1,18 @@
 {
-  "_what_this_is": "2-family \u00b7 section \u2014 LONGITUDINAL SECTION",
+  "_what_this_is": "2-family \u00b7 section \u2014 PRIVATE STAIR + ROOF / HEADROOM SECTIONS",
   "id": "A-D5",
   "file": "2-family-section.json",
   "board": "2-family",
   "typology": "2-family",
-  "asset_type": "svg_drawing",
+  "asset_type": "ai_generated_drawing_from_geometry_reference",
   "drawing_type": "section",
-  "status": "draft_exists",
-  "label": "LONGITUDINAL SECTION",
+  "status": "final_candidate",
+  "label": "PRIVATE STAIR + ROOF / HEADROOM SECTIONS",
   "output": {
-    "path": "boards/2-family/drawings/section.svg"
+    "path": "boards/2-family/ai-drawings/section.png"
   },
-  "draft_path": "boards/2-family/drawings/section.svg",
+  "geometry_reference": "boards/2-family/drawings/section.svg",
+  "prompt_package": "boards/2-family/ai-drawings/PROMPTS.md",
   "generator": {
     "type": "svg",
     "scale": "1 ft = 12 px",
@@ -22,19 +23,22 @@
     "style_ref": "design_system.svg_style"
   },
   "program": {
-    "cut": "front-to-back through center",
+    "cut": "paired private-stair and transverse roof/headroom sections",
     "show": [
-      "covered porch with shed roof at front",
+      "two stacked straight private stair flights reversing at Level 2",
+      "36-inch-clear stair and 36-inch landings",
+      "6 ft 8 in minimum headroom beneath a side stair dormer",
       "Level 1 floor-to-floor 9 ft-6 in",
       "Level 2 floor-to-floor 9 ft-0 in",
-      "attic half-story inside a 12:12 front-gable roof with dormer",
+      "attic half-story inside a 12:12 front-gable roof with side stair dormer",
       "slab-on-grade with grade hatch (NO basement)",
       "LOWER FLAT zone in Level 1; UPPER FLAT zone spanning Level 2 + attic",
-      "two windows in section",
-      "gutter ticks"
+      "actual roof midpoint 22 ft 6 in below the 35 ft maximum",
+      "one-hour horizontal separation between dwelling units"
     ],
     "must_label": [
-      "+/- 35 ft-0 in MAX TO ROOF MIDPOINT (PERMIT LIMIT)",
+      "22 ft-6 in ACTUAL ROOF MIDPOINT < 35 ft-0 in MAX",
+      "36 in CLEAR / 6 ft-8 in MIN HEADROOM",
       "SLAB ON GRADE - NO BASEMENT",
       "50 ft-0 in total depth (incl porch)",
       "6 ft porch + 44 ft conditioned",

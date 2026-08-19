@@ -7,10 +7,10 @@
   "concept": "COURTSTACK",
   "asset_type": "render",
   "role": "hero",
-  "status": "to_generate",
+  "status": "generated",
   "label": "Hero - three-quarter street view",
   "output": {
-    "path": "boards/4-family/renders/hero.jpg"
+    "path": "boards/4-family/renders/hero.png"
   },
   "generator": {
     "type": "ai_image",

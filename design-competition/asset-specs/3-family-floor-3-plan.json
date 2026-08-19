@@ -7,7 +7,7 @@
   "asset_type": "svg_drawing",
   "drawing_type": "floor_plan",
   "level": 3,
-  "status": "to_generate",
+  "status": "generated",
   "label": "LEVEL 3 - FLAT C - 1 BR / 1 BA - +/-640 SF",
   "output": {
     "path": "boards/3-family/drawings/floor-3.svg"
@@ -54,7 +54,7 @@
     ],
     "must_label": [
       "FLAT C 1 BR / 1 BA +/-640 SF",
-      "3-STORY - 3 FLATS TOTAL +/-2,280 SF",
+      "3-STORY - 3 FLATS TOTAL +/-2,410 SF",
       "24 ft width"
     ]
   },

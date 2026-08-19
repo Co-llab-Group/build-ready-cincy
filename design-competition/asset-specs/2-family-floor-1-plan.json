@@ -1,18 +1,19 @@
 {
-  "_what_this_is": "2-family \u00b7 floor_plan \u2014 LEVEL 1 - LOWER FLAT - 1 BR / 1 BA - +/-740 SF",
+  "_what_this_is": "2-family \u00b7 floor_plan \u2014 LEVEL 1 - LOWER FLAT - 1 BR / 1 BA - APPROX. 650 SF",
   "id": "A-D2",
   "file": "2-family-floor-1-plan.json",
   "board": "2-family",
   "typology": "2-family",
-  "asset_type": "svg_drawing",
+  "asset_type": "ai_generated_drawing_from_geometry_reference",
   "drawing_type": "floor_plan",
   "level": 1,
-  "status": "draft_exists",
-  "label": "LEVEL 1 - LOWER FLAT - 1 BR / 1 BA - +/-740 SF",
+  "status": "final_candidate",
+  "label": "LEVEL 1 - LOWER FLAT - 1 BR / 1 BA - APPROX. 650 SF",
   "output": {
-    "path": "boards/2-family/drawings/floor-1.svg"
+    "path": "boards/2-family/ai-drawings/level-1.png"
   },
-  "draft_path": "boards/2-family/drawings/floor-1.svg",
+  "geometry_reference": "boards/2-family/drawings/floor-1.svg",
+  "prompt_package": "boards/2-family/ai-drawings/PROMPTS.md",
   "generator": {
     "type": "svg",
     "scale": "1 ft = 12 px",
@@ -23,9 +24,13 @@
     "style_ref": "design_system.svg_style"
   },
   "program": {
-    "envelope_ft": [
+    "conditioned_envelope_ft": [
       16,
-      50
+      44
+    ],
+    "covered_porch_ft": [
+      16,
+      6
     ],
     "rooms": [
       {
@@ -34,7 +39,7 @@
       },
       {
         "name": "STAIR HALL",
-        "note": "straight-run stair along east side ~3 ft x 12 ft, UP arrow; shared circulation to upper flat"
+        "note": "enclosed 36-inch-clear straight private upper-unit stair at front-right; entered only from its separate porch door; no connection to lower dwelling"
       },
       {
         "name": "LIVING / KITCHEN",
@@ -52,15 +57,15 @@
       },
       {
         "name": "BEDROOM",
-        "note": "rear, with closet"
+        "note": "rear-left, with closet, direct emergency-escape window, and interior door to rear hall"
       },
       {
         "name": "LAUNDRY / MECH",
-        "note": "closet; rear door to patio"
+        "note": "hall-accessed closet; separate rear hall continues to patio door"
       }
     ],
     "must_label": [
-      "LOWER FLAT 1 BR / 1 BA +/-740 SF",
+      "LOWER FLAT 1 BR / 1 BA APPROX. 650 SF",
       "NO-STEP ENTRY",
       "16 ft width",
       "50 ft depth (incl porch)"

@@ -7,12 +7,13 @@
   "concept": "PORCHLIGHT",
   "asset_type": "render",
   "role": "hero",
-  "status": "draft_exists",
+  "status": "final_candidate",
   "label": "Hero - three-quarter street view",
   "output": {
-    "path": "boards/2-family/renders/hero.jpg"
+    "path": "boards/2-family/renders/hero-no-step-v2.png"
   },
   "draft_path": "boards/2-family/renders/hero.jpg",
+  "refinement_prompt": "boards/2-family/ai-drawings/PROMPTS.md#hero-no-step-correction",
   "generator": {
     "type": "ai_image",
     "aspect_ratio": "3:2 landscape",

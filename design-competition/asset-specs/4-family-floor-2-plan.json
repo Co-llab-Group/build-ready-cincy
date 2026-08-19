@@ -1,5 +1,5 @@
 {
-  "_what_this_is": "4-family \u00b7 floor_plan \u2014 LEVEL 2 - FLATS 3 & 4 (lower level of upper two-story flats) - +/-1,000 SF each over 2 levels",
+  "_what_this_is": "4-family \u00b7 floor_plan \u2014 LEVEL 2 - FLATS 3 & 4 (lower level of upper two-story flats) - +/-1,036 SF gross each over 2 levels",
   "id": "C-D3",
   "file": "4-family-floor-2-plan.json",
   "board": "4-family",
@@ -7,8 +7,8 @@
   "asset_type": "svg_drawing",
   "drawing_type": "floor_plan",
   "level": 2,
-  "status": "to_generate",
-  "label": "LEVEL 2 - FLATS 3 & 4 (lower level of upper two-story flats) - +/-1,000 SF each over 2 levels",
+  "status": "generated",
+  "label": "LEVEL 2 - FLATS 3 & 4 (lower level of upper two-story flats) - +/-1,036 SF gross each over 2 levels",
   "output": {
     "path": "boards/4-family/drawings/floor-2.svg"
   },
@@ -52,7 +52,7 @@
       }
     ],
     "must_label": [
-      "FLATS 3 & 4 (1 of 2) 2 BR / 1.5 BA +/-1,000 SF over 2 levels",
+      "FLATS 3 & 4 (1 of 2) 2 BR / 1.5 BA +/-1,036 SF gross over 2 levels",
       "28 ft width",
       "44 ft depth"
     ]
