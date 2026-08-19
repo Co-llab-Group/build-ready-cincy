@@ -1,0 +1,112 @@
+{
+  "schema_version": "co_llab_buildready_sample_catalog.v1",
+  "effective_date": "2026-08-02",
+  "classification": "internal_dimensional_prototypes",
+  "source_authority": "internal_estimated",
+  "approval_status": "not_applicable",
+  "fit_ready": true,
+  "finance_ready": false,
+  "underwriting_ready": false,
+  "disclaimer": "Sample plans only; not City-authored, City-reviewed, pre-approved, permit-ready, or construction documents.",
+  "fit_dimension_rule": "The modeled width and depth include the covered front porch.",
+  "operational_model": "/Users/hoff/dev/pre-dev-intel/app/web/features/underwriting/buildready-sample-plan-catalog.ts",
+  "sources": [
+    "design-competition/BuildReady-Design-Competition-Brief-May2026.pdf",
+    "design-competition/asset-specs/"
+  ],
+  "plans": [
+    {
+      "id": "co-llab-buildready-duplex-full-depth",
+      "code": "CL-D2-A",
+      "name": "Porchlight Duplex — Full Depth",
+      "family": "two_family",
+      "units": 2,
+      "stories": 2.5,
+      "target_lot_ft": { "width": 25, "depth": 100 },
+      "fit_footprint_ft": { "width": 16, "depth": 50 },
+      "modeled_building_sf": 1890,
+      "program": [
+        { "count": 1, "label": "Lower flat", "bedrooms": 1, "bathrooms": 1, "avg_unit_sf": 740 },
+        { "count": 1, "label": "Upper maisonette", "bedrooms": 2, "bathrooms": 1.5, "avg_unit_sf": 1150 }
+      ],
+      "variant": "full_depth"
+    },
+    {
+      "id": "co-llab-buildready-duplex-compact",
+      "code": "CL-D2-B",
+      "name": "Porchlight Compact Duplex",
+      "family": "two_family",
+      "units": 2,
+      "stories": 2,
+      "target_lot_ft": { "width": 25, "depth": 100 },
+      "fit_footprint_ft": { "width": 16, "depth": 44 },
+      "modeled_building_sf": 1400,
+      "program": [
+        { "count": 2, "label": "Compact flat", "bedrooms": 1, "bathrooms": 1, "avg_unit_sf": 700 }
+      ],
+      "variant": "compact"
+    },
+    {
+      "id": "co-llab-buildready-triplex-full-depth",
+      "code": "CL-T3-A",
+      "name": "Three-Flat House — Full Depth",
+      "family": "three_family",
+      "units": 3,
+      "stories": 3,
+      "target_lot_ft": { "width": 30, "depth": 100 },
+      "fit_footprint_ft": { "width": 24, "depth": 50 },
+      "modeled_building_sf": 2280,
+      "program": [
+        { "count": 2, "label": "Two-bedroom flat", "bedrooms": 2, "bathrooms": 1, "avg_unit_sf": 820 },
+        { "count": 1, "label": "One-bedroom flat", "bedrooms": 1, "bathrooms": 1, "avg_unit_sf": 640 }
+      ],
+      "variant": "full_depth"
+    },
+    {
+      "id": "co-llab-buildready-triplex-compact",
+      "code": "CL-T3-B",
+      "name": "Compact Three-Flat",
+      "family": "three_family",
+      "units": 3,
+      "stories": 3,
+      "target_lot_ft": { "width": 30, "depth": 100 },
+      "fit_footprint_ft": { "width": 22, "depth": 46 },
+      "modeled_building_sf": 1950,
+      "program": [
+        { "count": 3, "label": "Compact flat", "bedrooms": 1, "bathrooms": 1, "avg_unit_sf": 650 }
+      ],
+      "variant": "compact"
+    },
+    {
+      "id": "co-llab-buildready-fourplex-full-depth",
+      "code": "CL-F4-A",
+      "name": "Four-Flat House — Full Depth",
+      "family": "four_family",
+      "units": 4,
+      "stories": 2.5,
+      "target_lot_ft": { "width": 40, "depth": 100 },
+      "fit_footprint_ft": { "width": 28, "depth": 50 },
+      "modeled_building_sf": 3220,
+      "program": [
+        { "count": 2, "label": "Lower flat", "bedrooms": 1, "bathrooms": 1, "avg_unit_sf": 610 },
+        { "count": 2, "label": "Upper maisonette", "bedrooms": 2, "bathrooms": 1.5, "avg_unit_sf": 1000 }
+      ],
+      "variant": "full_depth"
+    },
+    {
+      "id": "co-llab-buildready-fourplex-compact",
+      "code": "CL-F4-B",
+      "name": "Compact Four-Flat",
+      "family": "four_family",
+      "units": 4,
+      "stories": 2,
+      "target_lot_ft": { "width": 40, "depth": 100 },
+      "fit_footprint_ft": { "width": 26, "depth": 46 },
+      "modeled_building_sf": 2600,
+      "program": [
+        { "count": 4, "label": "Compact flat", "bedrooms": 1, "bathrooms": 1, "avg_unit_sf": 650 }
+      ],
+      "variant": "compact"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "_what_this_is": "3-family \u00b7 floor_plan \u2014 LEVEL 1 - FLAT A - 2 BR / 1 BA - +/-820 SF",
+  "_what_this_is": "3-family \u00b7 floor_plan \u2014 LEVEL 1 - FLAT A - 2 BR / 1 BA - +/-870 SF",
   "id": "B-D2",
   "file": "3-family-floor-1-plan.json",
   "board": "3-family",
@@ -7,8 +7,8 @@
   "asset_type": "svg_drawing",
   "drawing_type": "floor_plan",
   "level": 1,
-  "status": "to_generate",
-  "label": "LEVEL 1 - FLAT A - 2 BR / 1 BA - +/-820 SF",
+  "status": "generated",
+  "label": "LEVEL 1 - FLAT A - 2 BR / 1 BA - +/-870 SF",
   "output": {
     "path": "boards/3-family/drawings/floor-1.svg"
   },
@@ -63,7 +63,7 @@
       }
     ],
     "must_label": [
-      "FLAT A 2 BR / 1 BA +/-820 SF",
+      "FLAT A 2 BR / 1 BA +/-870 SF",
       "NO-STEP ENTRY",
       "24 ft width",
       "50 ft depth (incl porch)"

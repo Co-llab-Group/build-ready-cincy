@@ -7,7 +7,7 @@
   "asset_type": "svg_drawing",
   "drawing_type": "floor_plan",
   "level": "attic_half_story",
-  "status": "to_generate",
+  "status": "generated",
   "label": "ATTIC HALF-STORY - FLATS 3 & 4 (upper level) - bedrooms under paired gables",
   "output": {
     "path": "boards/4-family/drawings/attic.svg"
@@ -45,7 +45,7 @@
     ],
     "must_label": [
       "FLATS 3 & 4 (2 of 2)",
-      "2.5-STORY - 4 FLATS TOTAL +/-3,220 SF",
+      "2.5-STORY - 4 FLATS TOTAL +/-3,172 GROSS SF",
       "paired gables / dormers"
     ]
   },

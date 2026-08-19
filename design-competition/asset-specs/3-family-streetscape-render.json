@@ -7,10 +7,10 @@
   "concept": "STACKHOUSE",
   "asset_type": "render",
   "role": "streetscape_scalable",
-  "status": "to_generate",
+  "status": "generated",
   "label": "Streetscape - one plan, three facades (scalability)",
   "output": {
-    "path": "boards/3-family/renders/streetscape.jpg"
+    "path": "boards/3-family/renders/streetscape.png"
   },
   "generator": {
     "type": "ai_image",

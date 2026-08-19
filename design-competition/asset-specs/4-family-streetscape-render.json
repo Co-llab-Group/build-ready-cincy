@@ -7,10 +7,10 @@
   "concept": "COURTSTACK",
   "asset_type": "render",
   "role": "streetscape_scalable",
-  "status": "to_generate",
+  "status": "generated",
   "label": "Streetscape - one plan, varied facades (scalability)",
   "output": {
-    "path": "boards/4-family/renders/streetscape.jpg"
+    "path": "boards/4-family/renders/streetscape.png"
   },
   "generator": {
     "type": "ai_image",

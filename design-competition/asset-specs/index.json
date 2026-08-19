@@ -11,8 +11,8 @@
       "what_it_is": "2-family \u00b7 hero \u2014 Hero - three-quarter street view",
       "board": "2-family",
       "asset_type": "render",
-      "status": "draft_exists",
-      "output_path": "boards/2-family/renders/hero.jpg"
+      "status": "final_candidate",
+      "output_path": "boards/2-family/renders/hero-no-step-v2.png"
     },
     {
       "id": "A-R2",
@@ -20,8 +20,8 @@
       "what_it_is": "2-family \u00b7 streetscape_scalable \u2014 Streetscape - one plan, three facades (scalability)",
       "board": "2-family",
       "asset_type": "render",
-      "status": "draft_exists",
-      "output_path": "boards/2-family/renders/streetscape.jpg"
+      "status": "final_candidate",
+      "output_path": "boards/2-family/renders/streetscape-paired-doors-v3.png"
     },
     {
       "id": "A-R3",
@@ -37,45 +37,45 @@
       "file": "2-family-site-plan.json",
       "what_it_is": "2-family \u00b7 site_plan \u2014 SITE PLAN",
       "board": "2-family",
-      "asset_type": "svg_drawing",
-      "status": "draft_exists",
-      "output_path": "boards/2-family/drawings/site.svg"
+      "asset_type": "ai_generated_drawing_from_geometry_reference",
+      "status": "final_candidate",
+      "output_path": "boards/2-family/ai-drawings/site.png"
     },
     {
       "id": "A-D2",
       "file": "2-family-floor-1-plan.json",
-      "what_it_is": "2-family \u00b7 floor_plan \u2014 LEVEL 1 - LOWER FLAT - 1 BR / 1 BA - +/-740 SF",
+      "what_it_is": "2-family \u00b7 floor_plan \u2014 LEVEL 1 - LOWER FLAT - 1 BR / 1 BA - APPROX. 650 SF",
       "board": "2-family",
-      "asset_type": "svg_drawing",
-      "status": "draft_exists",
-      "output_path": "boards/2-family/drawings/floor-1.svg"
+      "asset_type": "ai_generated_drawing_from_geometry_reference",
+      "status": "final_candidate",
+      "output_path": "boards/2-family/ai-drawings/level-1.png"
     },
     {
       "id": "A-D3",
       "file": "2-family-floor-2-plan.json",
-      "what_it_is": "2-family \u00b7 floor_plan \u2014 LEVEL 2 - UPPER FLAT (1 of 2) - +/-760 SF",
+      "what_it_is": "2-family \u00b7 floor_plan \u2014 LEVEL 2 - UPPER FLAT (1 of 2) - APPROX. 704 SF",
       "board": "2-family",
-      "asset_type": "svg_drawing",
-      "status": "draft_exists",
-      "output_path": "boards/2-family/drawings/floor-2.svg"
+      "asset_type": "ai_generated_drawing_from_geometry_reference",
+      "status": "final_candidate",
+      "output_path": "boards/2-family/ai-drawings/level-2.png"
     },
     {
       "id": "A-D4",
       "file": "2-family-attic-plan.json",
-      "what_it_is": "2-family \u00b7 floor_plan \u2014 ATTIC HALF-STORY - UPPER FLAT (2 of 2) - +/-390 SF",
+      "what_it_is": "2-family \u00b7 floor_plan \u2014 ATTIC HALF-STORY - UPPER FLAT (2 of 2) - APPROX. 278 USABLE SF",
       "board": "2-family",
-      "asset_type": "svg_drawing",
-      "status": "draft_exists",
-      "output_path": "boards/2-family/drawings/attic.svg"
+      "asset_type": "ai_generated_drawing_from_geometry_reference",
+      "status": "final_candidate",
+      "output_path": "boards/2-family/ai-drawings/attic.png"
     },
     {
       "id": "A-D5",
       "file": "2-family-section.json",
-      "what_it_is": "2-family \u00b7 section \u2014 LONGITUDINAL SECTION",
+      "what_it_is": "2-family \u00b7 section \u2014 PRIVATE STAIR + ROOF / HEADROOM SECTIONS",
       "board": "2-family",
-      "asset_type": "svg_drawing",
-      "status": "draft_exists",
-      "output_path": "boards/2-family/drawings/section.svg"
+      "asset_type": "ai_generated_drawing_from_geometry_reference",
+      "status": "final_candidate",
+      "output_path": "boards/2-family/ai-drawings/section.png"
     },
     {
       "id": "B-R1",

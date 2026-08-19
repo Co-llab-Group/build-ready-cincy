@@ -1,18 +1,19 @@
 {
-  "_what_this_is": "2-family \u00b7 floor_plan \u2014 LEVEL 2 - UPPER FLAT (1 of 2) - +/-760 SF",
+  "_what_this_is": "2-family \u00b7 floor_plan \u2014 LEVEL 2 - UPPER FLAT (1 of 2) - APPROX. 704 SF",
   "id": "A-D3",
   "file": "2-family-floor-2-plan.json",
   "board": "2-family",
   "typology": "2-family",
-  "asset_type": "svg_drawing",
+  "asset_type": "ai_generated_drawing_from_geometry_reference",
   "drawing_type": "floor_plan",
   "level": 2,
-  "status": "draft_exists",
-  "label": "LEVEL 2 - UPPER FLAT (1 of 2) - +/-760 SF",
+  "status": "final_candidate",
+  "label": "LEVEL 2 - UPPER FLAT (1 of 2) - APPROX. 704 SF",
   "output": {
-    "path": "boards/2-family/drawings/floor-2.svg"
+    "path": "boards/2-family/ai-drawings/level-2.png"
   },
-  "draft_path": "boards/2-family/drawings/floor-2.svg",
+  "geometry_reference": "boards/2-family/drawings/floor-2.svg",
+  "prompt_package": "boards/2-family/ai-drawings/PROMPTS.md",
   "generator": {
     "type": "svg",
     "scale": "1 ft = 12 px",
@@ -30,7 +31,7 @@
     "rooms": [
       {
         "name": "STAIR",
-        "note": "arrives from Level 1; second run continues UP to attic"
+        "note": "private stair arrives from Level 1 at rear landing; upper run reverses direction and continues to attic; 36 inches clear"
       },
       {
         "name": "LIVING / KITCHEN",
@@ -52,11 +53,11 @@
       },
       {
         "name": "BEDROOM 1",
-        "note": "rear, with closet"
+        "note": "rear-left, with closet, direct rear emergency-escape window, and interior door to hall; no rear exterior door or landing"
       }
     ],
     "must_label": [
-      "UPPER FLAT (1 of 2) +/-760 SF",
+      "UPPER FLAT (1 of 2) APPROX. 704 SF",
       "16 ft width",
       "44 ft depth"
     ]

@@ -6,7 +6,7 @@
   "typology": "4-family",
   "asset_type": "svg_drawing",
   "drawing_type": "site_plan",
-  "status": "to_generate",
+  "status": "generated",
   "label": "SITE PLAN",
   "output": {
     "path": "boards/4-family/drawings/site.svg"
@@ -41,7 +41,7 @@
       "level no-step walks",
       "rear shared open space / patio ~16x16",
       "trash/recycling + bike enclosure ~10x8",
-      "two exterior egress stairs (one each side) serving the upper two-story flats",
+      "two enclosed private stair cores inside the outer edges of the footprint serving the upper two-story flats",
       "street tree(s)",
       "public sidewalk"
     ],
@@ -52,7 +52,7 @@
       "6 ft side yard",
       "covered porch",
       "trash/recycle + bike",
-      "exterior stairs"
+      "no exterior stairs; two internal stair cores"
     ],
     "include": [
       "north arrow (north up)",

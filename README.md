@@ -11,6 +11,16 @@
 - Interactive two-family board: `design-competition/boards/2-family/board/porchlight-board.html`
 - One-page PDF export: `design-competition/boards/2-family/out/porchlight-board-letter.pdf`
 
+## CO-LLAB sample plan packet
+
+- Sample catalog: `sample-plans/catalog.v1.json`
+- Scope and provenance: `sample-plans/README.md`
+
+The six records in that packet are internal dimensional prototypes for testing the parcel-fit
+workflow in `/Users/hoff/dev/pre-dev-intel/app`. They are not City-authored, City-reviewed,
+pre-approved, permit-ready, or construction documents. The older P1–P6 material below remains
+archival research and is not the active sample catalog or a substitute for the City’s future plans.
+
 ---
 
 ## 0. Read this first — three tracks, don't conflate them

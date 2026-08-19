@@ -6,7 +6,7 @@
   "typology": "3-family",
   "asset_type": "svg_drawing",
   "drawing_type": "site_plan",
-  "status": "to_generate",
+  "status": "generated",
   "label": "SITE PLAN",
   "output": {
     "path": "boards/3-family/drawings/site.svg"

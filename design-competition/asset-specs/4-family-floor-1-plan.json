@@ -1,5 +1,5 @@
 {
-  "_what_this_is": "4-family \u00b7 floor_plan \u2014 LEVEL 1 - FLATS 1 & 2 - each 1 BR / 1 BA - +/-610 SF",
+  "_what_this_is": "4-family \u00b7 floor_plan \u2014 LEVEL 1 - FLATS 1 & 2 - each 1 BR / 1 BA - +/-550 SF",
   "id": "C-D2",
   "file": "4-family-floor-1-plan.json",
   "board": "4-family",
@@ -7,8 +7,8 @@
   "asset_type": "svg_drawing",
   "drawing_type": "floor_plan",
   "level": 1,
-  "status": "to_generate",
-  "label": "LEVEL 1 - FLATS 1 & 2 - each 1 BR / 1 BA - +/-610 SF",
+  "status": "generated",
+  "label": "LEVEL 1 - FLATS 1 & 2 - each 1 BR / 1 BA - +/-550 SF",
   "output": {
     "path": "boards/4-family/drawings/floor-1.svg"
   },
@@ -55,7 +55,7 @@
       "rear doors to shared open space"
     ],
     "must_label": [
-      "FLAT 1 & FLAT 2 each 1 BR / 1 BA +/-610 SF",
+      "FLAT 1 & FLAT 2 each 1 BR / 1 BA +/-550 SF",
       "FLAT 1 ACCESSIBLE / NO-STEP",
       "28 ft width",
       "50 ft depth (incl porch)"
